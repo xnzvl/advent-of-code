@@ -1,9 +1,10 @@
-INPUT_FILE = 'input'
-ROLL_OF_PAPER = '@'
-EMPTY = '.'
-
 Diagram = list[list[str]]
 Coordinates = tuple[int, int]
+
+
+EMPTY = '.'
+INPUT_FILE = 'input'
+ROLL_OF_PAPER = '@'
 
 
 def count_rolls_nearby(diagram: Diagram, row: int, col: int) -> int:
